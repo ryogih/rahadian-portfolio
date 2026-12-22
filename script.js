@@ -68,7 +68,7 @@
       job2Desc: 'Experience supporting production management activities in a manufacturing environment, within the ice maker department.',
       job3Desc: 'Supported waterglass process evaluation through mass balance calculations, heat balance evaluation, and furnace thermal efficiency analysis.',
       job3Point1: 'Mass balance of silica sand and soda ash raw materials.', job3Point2: 'Evaluation of energy distribution from Compressed Natural Gas (CNG).',
-      job3Point3: 'Calculated and evaluated furnace thermal efficiency, with an estimated result of approximately 86%.'
+      job3Point3: 'Calculated and evaluated furnace thermal efficiency, with an estimated result of approximately 86%',
       workLabel: 'SKILLS &amp; SELECTED WORK', workTitle: 'Turning questions<br><em>into useful insights.</em>',
       skillsKicker: 'CORE TOOLKIT', skillsTitle: 'Tools &amp; capabilities', dataAnalytics: 'DATA &amp; ANALYTICS',
       programming: 'PROGRAMMING &amp; BI', learning: 'Learning', engineering: 'ENGINEERING &amp; TOOLS', financeSkills: 'FINANCE &amp; INVESTMENT',
