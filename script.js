@@ -30,7 +30,7 @@
       job3Point3: 'Menghitung dan mengevaluasi efisiensi termal furnace; hasil perhitungan menunjukkan efisiensi sekitar 86%.',
       workLabel: 'KEAHLIAN &amp; KARYA PILIHAN', workTitle: 'Mengubah pertanyaan<br><em>menjadi insight berguna.</em>',
       skillsKicker: 'PERANGKAT UTAMA', skillsTitle: 'Tools &amp; kemampuan', dataAnalytics: 'DATA &amp; ANALITIK',
-      programming: 'PEMROGRAMAN &amp; BI', learning: 'Dipelajari', engineering: 'ENGINEERING &amp; TOOLS', financeSkills: 'FINANCE &amp; INVESTMENT', financeSkills: 'FINANCE &amp; INVESTMENT',
+      programming: 'PEMROGRAMAN &amp; BI', learning: 'Dipelajari', engineering: 'ENGINEERING &amp; TOOLS', financeSkills: 'FINANCE &amp; INVESTMENT',
       approachKicker: 'PENDEKATAN KERJA', approachTitle: 'Pahami prosesnya. Pertanyakan datanya. Jelaskan insight-nya.',
       approachText: 'Menggabungkan pemahaman operasional dengan pola pikir analitis dan pembelajaran berkelanjutan.',
       selectedProjects: 'PROYEK PILIHAN', projectDisclaimer: 'Portfolio pembelajaran &amp; penelitian', developmentKicker: 'SEDANG DIKEMBANGKAN', financeTrackTitle: 'Finance &amp; Investment Analysis', financeTrackText: 'Sedang membangun studi analisis emiten BEI secara bertahap, mulai dari membaca laporan keuangan, menghitung rasio, memahami kinerja bisnis, hingga mempelajari valuasi. Studi akan ditampilkan sebagai proyek setelah analisis dan dokumentasinya siap.', inProgress: 'DALAM PROSES', viewLinkedIn: 'Lihat Profil LinkedIn ↗', bootcampProject: 'PROYEK BOOTCAMP',
@@ -71,7 +71,7 @@
       job3Point3: 'Calculated and evaluated furnace thermal efficiency, with an estimated result of approximately 86%.'
       workLabel: 'SKILLS &amp; SELECTED WORK', workTitle: 'Turning questions<br><em>into useful insights.</em>',
       skillsKicker: 'CORE TOOLKIT', skillsTitle: 'Tools &amp; capabilities', dataAnalytics: 'DATA &amp; ANALYTICS',
-      programming: 'PROGRAMMING &amp; BI', learning: 'Learning', engineering: 'ENGINEERING &amp; TOOLS',
+      programming: 'PROGRAMMING &amp; BI', learning: 'Learning', engineering: 'ENGINEERING &amp; TOOLS', financeSkills: 'FINANCE &amp; INVESTMENT',
       approachKicker: 'WORKING APPROACH', approachTitle: 'Understand the process. Question the data. Explain the insight.',
       approachText: 'Combining operational understanding with analytical thinking and continuous learning.',
       selectedProjects: 'SELECTED PROJECTS', projectDisclaimer: 'Learning &amp; research portfolio', developmentKicker: 'CURRENT DEVELOPMENT', financeTrackTitle: 'Finance &amp; Investment Analysis', financeTrackText: 'Building an Indonesian listed-company analysis practice, progressing from reading financial statements and calculating ratios to understanding business performance and learning valuation. This will be presented as a project once the analysis and documentation are ready.', inProgress: 'IN PROGRESS', viewLinkedIn: 'View LinkedIn Profile ↗', bootcampProject: 'BOOTCAMP PROJECT',
