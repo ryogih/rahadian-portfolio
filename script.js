@@ -103,7 +103,9 @@
 
   function setTheme(theme) {
     root.dataset.theme = theme;
+    root.style.colorScheme = theme;
     themeToggle.querySelector('.theme-icon').textContent = theme === 'dark' ? '☀' : '☾';
+    themeToggle.setAttribute('aria-pressed', String(theme === 'dark'));
     themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
     document.querySelector('meta[name="theme-color"]').setAttribute('content', theme === 'dark' ? '#0d1524' : '#f8f5ef');
     localStorage.setItem('portfolio-theme', theme);
@@ -111,7 +113,8 @@
 
   const savedTheme = localStorage.getItem('portfolio-theme');
   const savedLanguage = localStorage.getItem('portfolio-language');
-  setTheme(savedTheme || 'light');
+  const systemPrefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  setTheme(savedTheme || (systemPrefersDark ? 'dark' : 'light'));
   setLanguage(savedLanguage || 'id');
 
   themeToggle.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
